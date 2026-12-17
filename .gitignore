@@ -1,0 +1,9 @@
+# Excel lock files and system files
+~$*
+.DS_Store
+
+# Source documents stay private
+*.pdf
+*.pptx
+*.docx
+*.xls
